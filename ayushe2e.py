@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Created by: Xmarty Ayush King
+Created by: Suraj xwd King
 """
 
 import json
@@ -39,7 +39,7 @@ def clear_screen():
 def print_logo():
     logo = f"""{Colors.CYAN}{Colors.BOLD}
 ╔═══════════════════════════════════════════════════════════╗
-║{Colors.GREEN}Owner Contact: 9919180262{Colors.CYAN}                                                                              
+║{Colors.GREEN}Owner Contact: 8452969216{Colors.CYAN}                                                                              
 ║{Colors.GREEN}tool: Cookie Loader{Colors.CYAN}                     
 .s5SSSs.  .s5 s.  .s    s.  .s5SSSs.  .s    s.  
       SS.     SS.       SS.       SS.       SS. 
@@ -52,7 +52,7 @@ SS    ;,.   ;,.   SS    ;,. .,;   ;,. SS    ;,.
 :;    ;:'   ;:'   `:;;;;;:' `:;;;;;:' :;    ;:'                                                  
 ║{Colors.YELLOW}Facebook Inbox End to End Tool{Colors.CYAN}              
 ║{Colors.YELLOW}Ak Helping Zone Brand{Colors.CYAN}                                                                       
-║{Colors.GREEN}Created by: Xmarty Ayush King{Colors.CYAN}                   
+║{Colors.GREEN}Created by: Suraj xwd King{Colors.CYAN}                   
 ║                                                           
 ╚═══════════════════════════════════════════════════════════╝
 {Colors.RESET}"""
